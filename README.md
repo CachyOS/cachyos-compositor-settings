@@ -31,7 +31,7 @@ kanshi
 | - | - |
 
 1. `kanshi` is universal Wayland monitors and profiles managing daemon. It starts with `graphical-session.target` and belongs to `session.slice` group.
-2. `nocatalia` is Wayland widgets framework. Same as `kanshi`.
+2. `noctalia` is Wayland widgets framework. Same as `kanshi`.
 
 XDG Autostart directive allows to create more streamlined Autostart entities without compositor config changing.
 UWSM introduces `slice` managment, UWSM slices  have 3 layers:
